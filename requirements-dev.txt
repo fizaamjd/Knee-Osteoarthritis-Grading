@@ -1,5 +1,5 @@
 -r requirements.txt
 nbformat==5.11.1
-pytest==9.1.1
-ruff==0.17.1
-PyYAML==6.0.3
+pytest==9.2.0
+ruff==0.17.6
+PyYAML==6.0.4
