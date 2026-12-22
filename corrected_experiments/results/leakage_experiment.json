@@ -1,0 +1,122 @@
+{
+ "test_images": 856,
+ "test_patients": 802,
+ "test_images_with_patient_in_train_or_val": 590,
+ "test_patients_shared": 590,
+ "metrics": {
+  "accuracy": {
+   "value": 0.6916,
+   "ci95": [
+    0.6561,
+    0.7239
+   ]
+  },
+  "balanced_accuracy": {
+   "value": 0.7232,
+   "ci95": [
+    0.6874,
+    0.7542
+   ]
+  },
+  "macro_f1": {
+   "value": 0.7146,
+   "ci95": [
+    0.6794,
+    0.745
+   ]
+  },
+  "qwk": {
+   "value": 0.845,
+   "ci95": [
+    0.8185,
+    0.8687
+   ]
+  },
+  "mae": {
+   "value": 0.3528,
+   "ci95": [
+    0.3144,
+    0.3925
+   ]
+  },
+  "macro_auc": {
+   "value": 0.9072,
+   "ci95": [
+    0.8936,
+    0.9195
+   ]
+  },
+  "per_class": {
+   "0": {
+    "precision": 0.791,
+    "recall": 0.81,
+    "f1": 0.801,
+    "support": 337
+   },
+   "1": {
+    "precision": 0.409,
+    "recall": 0.494,
+    "f1": 0.447,
+    "support": 154
+   },
+   "2": {
+    "precision": 0.717,
+    "recall": 0.549,
+    "f1": 0.622,
+    "support": 226
+   },
+   "3": {
+    "precision": 0.76,
+    "recall": 0.841,
+    "f1": 0.798,
+    "support": 113
+   },
+   "4": {
+    "precision": 0.889,
+    "recall": 0.923,
+    "f1": 0.906,
+    "support": 26
+   }
+  },
+  "confusion": [
+   [
+    273,
+    53,
+    11,
+    0,
+    0
+   ],
+   [
+    50,
+    76,
+    27,
+    1,
+    0
+   ],
+   [
+    22,
+    53,
+    124,
+    27,
+    0
+   ],
+   [
+    0,
+    4,
+    11,
+    95,
+    3
+   ],
+   [
+    0,
+    0,
+    0,
+    2,
+    24
+   ]
+  ]
+ },
+ "acc_shared": 0.6677966101694915,
+ "acc_unshared": 0.7443609022556391,
+ "n_unshared": 266
+}

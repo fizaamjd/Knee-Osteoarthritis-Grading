@@ -1,0 +1,50 @@
+{
+ "SHAP-Grad-CAM-deletion": {
+  "median_diff": -0.062,
+  "p": 3.375077994860476e-14
+ },
+ "SHAP-Grad-CAM-insertion": {
+  "median_diff": -0.034,
+  "p": 0.21866240175859453
+ },
+ "Grad-CAM-LIME-deletion": {
+  "median_diff": -0.032,
+  "p": 0.0008156048825487261
+ },
+ "Grad-CAM-LIME-insertion": {
+  "median_diff": 0.059,
+  "p": 0.0037864469724659955
+ },
+ "SHAP-LIME-deletion": {
+  "median_diff": -0.103,
+  "p": 1.7763568394002505e-15
+ },
+ "SHAP-LIME-insertion": {
+  "median_diff": 0.064,
+  "p": 0.01330480151673541
+ },
+ "Grad-CAM-Random-deletion": {
+  "median_diff": -0.135,
+  "p": 6.616929226765933e-12
+ },
+ "Grad-CAM-Random-insertion": {
+  "median_diff": 0.155,
+  "p": 3.094002387626915e-08
+ },
+ "LIME-Random-deletion": {
+  "median_diff": -0.082,
+  "p": 0.0007549339759211904
+ },
+ "LIME-Random-insertion": {
+  "median_diff": 0.064,
+  "p": 0.0005966978973450665
+ },
+ "SHAP-Random-deletion": {
+  "median_diff": -0.215,
+  "p": 1.7763568394002505e-15
+ },
+ "SHAP-Random-insertion": {
+  "median_diff": 0.188,
+  "p": 6.78354924232849e-07
+ }
+}
