@@ -1,7 +1,7 @@
 # Corrected experiments (2026 revision)
 
 This folder holds the corrected evaluation behind the revised paper
-*Duplicates, Not Patient Overlap: A Leakage Audit of Deep-Learning Kellgren–Lawrence Grading With Tested Explanations*.
+*Knee Osteoarthritis Severity Grading With Deep Learning: A Rigorous Patient-Level Evaluation of Four CNNs With Tested SHAP, LIME and Grad-CAM Explanations*.
 
 The original 2024 notebooks in the repository root are kept for reference. Their scores are not independent test results: 2,834 of the 2,889 test images were byte-identical copies of training images, and the test folder was also used for early stopping.
 
